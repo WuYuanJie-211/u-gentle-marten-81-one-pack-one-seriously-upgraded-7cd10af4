@@ -1,0 +1,7 @@
+[![make.fun](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
+[![rank](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/WuYuanJie-211/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
+[![reward](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/WuYuanJie-211/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
+
+# One Pack, One Seriously Upgraded Bowl
+
+My entry for the [One Pack, One Seriously Upgraded Bowl](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) bounty on make.fun: one complete recipe that turns a single pack of instant noodles into a miso-butter chicken ramen, with exact amounts for the broth boost, protein, vegetables, egg and toppings, step-by-step cooking with times and heat, two variations, and three tips for a bowl that stays rich, balanced and not soggy. The star of the bowl is a miso-and-butter broth boost stirred into the packet seasoning, with thin-sliced chicken thigh, mushrooms, baby spinach, a jammy 6-minute-30-second egg, and spring onion, sesame and chilli oil on top. `main.ts` holds the full recipe text and writes it to `/output/entry.txt`.
